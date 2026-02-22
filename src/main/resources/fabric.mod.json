@@ -3,15 +3,16 @@
 	"id": "demomod",
 	"version": "${version}",
 	"name": "Boeboe Demo Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Demo Mod by Boeboe & Wannes",
 	"authors": [
-		"Me!"
+		"Boeboe",
+		"Wannes"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/boeboe",
+		"sources": "https://github.com/boeboe/boeboe-demo-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/demomod/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -20,6 +21,9 @@
 		],
 		"fabric-datagen": [
 			"be.boeboe.demomod.BoeboeDemoModDataGenerator"
+		],
+		"client": [
+			"be.boeboe.demomod.BoeboeDemoModClient"
 		]
 	},
 	"mixins": [
